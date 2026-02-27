@@ -1,0 +1,51 @@
+=== SIMULATION STARTED ===
+Running simulation with 10 clients, 4 queues for 20 time units
+=== TIME 0 ===
+=== TIME 1 ===
+=== TIME 2 ===
+(4, 4, 2)  arrived -> Queue 1
+Queue 1: Client 004 service time decreased to 3
+=== TIME 3 ===
+(8, 3, 3)  arrived -> Queue 2
+(10, 1, 3)  arrived -> Queue 3
+Queue 1: Client 004 service time decreased to 2
+Queue 2: Client 008 service time decreased to 2
+Queue 3: Client 010 service time decreased to 0
+(10, 3, 1) finished in Queue 3
+=== TIME 4 ===
+(1, 1, 4)  arrived -> Queue 3
+Queue 1: Client 004 service time decreased to 1
+Queue 2: Client 008 service time decreased to 1
+Queue 3: Client 001 service time decreased to 0
+(1, 4, 1) finished in Queue 3
+=== TIME 5 ===
+Queue 1: Client 004 service time decreased to 0
+(4, 2, 4) finished in Queue 1
+Queue 2: Client 008 service time decreased to 0
+(8, 3, 3) finished in Queue 2
+=== TIME 6 ===
+=== TIME 7 ===
+=== TIME 8 ===
+=== TIME 9 ===
+=== TIME 10 ===
+=== TIME 11 ===
+(2, 1, 11)  arrived -> Queue 1
+Queue 1: Client 002 service time decreased to 0
+(2, 11, 1) finished in Queue 1
+=== TIME 12 ===
+=== TIME 13 ===
+=== TIME 14 ===
+=== TIME 15 ===
+=== TIME 16 ===
+=== TIME 17 ===
+=== TIME 18 ===
+(7, 3, 18)  arrived -> Queue 1
+Queue 1: Client 007 service time decreased to 2
+=== TIME 19 ===
+(9, 4, 19)  arrived -> Queue 2
+Queue 1: Client 007 service time decreased to 1
+Queue 2: Client 009 service time decreased to 3
+=== TIME 20 ===
+Queue 1: Client 007 service time decreased to 0
+(7, 18, 3) finished in Queue 1
+Queue 2: Client 009 service time decreased to 2
